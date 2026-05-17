@@ -1,0 +1,101 @@
+body{
+    font-size: 20px;
+    background-color: bisque;
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+}
+header{
+    background-color: blueviolet;
+    text-align: center;
+    padding: 20px;
+
+}
+footer{
+    background-color: cadetblue;
+    text-align: center;
+    font-size: 12px;
+    clear: both;
+    padding: 20px;
+    background-image: url(zbysiu-kucharz.png);
+    background-size: 100px;
+}
+footer:hover{
+    background-image: url(filip-ruchanie.jpeg);
+    background-size: 100% 100%;
+    background-repeat: no-repeat;
+}
+main{
+    background-color: white;
+    padding: 0;
+    width: 80%;
+    height: 500px;
+    float: left;
+    margin: 0;
+}
+h2{
+    background-color: burlywood;
+    color: blue;
+}
+h2:hover{
+    background-color: chocolate;
+}
+aside{
+    background-color: rgb(99, 185, 178);
+    width: 20%;
+    height: 500px;
+    float: left;
+    margin: 0;
+}
+section{
+    padding: 20px;
+}
+nav{
+    padding: 10px;
+    background-color: black;
+}
+nav ul{
+    list-style-type: none;
+    text-align: center;
+}
+nav ul li{
+ display: inline-block;
+ margin-left: 15px;
+ margin-right: 15px;
+ background-color: orange;
+ padding: 10px;
+ 
+}
+nav ul li a{
+    text-decoration: none;
+    color: white;
+    
+}
+#kupka{
+    float: left;
+    width: 100px;
+    height: 100px;
+}
+table{
+font-family:Arial,sans-serif;
+font-size:16px;
+text-align: center;
+margin:auto;
+}
+
+th{
+background-color:rgb(42, 88, 94);
+color:rgb(160, 71, 44);
+} 
+table, th, td {
+border-collapse: collapse;
+border:1px solid black;
+padding:5px;
+} 
+#main2{
+    width: 100%;
+    
+}
+form{
+    width: 60%;
+    margin: auto;
+}
